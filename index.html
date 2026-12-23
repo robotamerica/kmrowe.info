@@ -10,10 +10,10 @@
 <meta property="og:description" content="Geographer, educator and poet based in Mexico.">
 <meta property="og:url" content="https://kmrowe.info/">
 <script>
-try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;else if(matchMedia("(prefers-color-scheme: light)").matches)document.documentElement.dataset.theme="paper"}catch(e){}
+try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t==="light"||t==="paper"?"paper":"dark";else if(matchMedia("(prefers-color-scheme: light)").matches)document.documentElement.dataset.theme="paper"}catch(e){}
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%BE%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <a class="skip" href="#about">Skip to content</a>
